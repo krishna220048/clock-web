@@ -1,0 +1,71 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 100%
+  );
+}
+
+.clock-container {
+  background: #54d43d;
+  background: linear-gradient(
+    90deg,
+    rgba(84, 212, 61, 1) 0%,
+    rgba(17, 183, 174, 1) 59%,
+    rgba(0, 198, 237, 1) 100%
+  );
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+  max-width: 270px;
+  margin: 200px auto 0px auto;
+  text-align: center;
+  animation: pulseGlow 3s infinite alternate;
+  transition: background-color 0.3s ease;
+
+}
+
+.clock-container:hover {
+  background-color: #1a6060;
+  box-shadow: 0 0 15px #6ee7b7;
+}
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 4px 24px rgb(255, 255, 255);
+  }
+  100% {
+    box-shadow: 0 0 20px #0230ff;
+  }
+}
+
+.clock-title {
+ color: white;
+  font-size: 1.4em;
+  font-weight: 600;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.clock-container:hover .clock-title {
+  color: #ffe66d;
+}
+
+.clock-time {
+  font-family: "Poppins", sans-serif;
+  color: #ffe66d;
+  font-size: 2.2em;
+  background: #22223b;
+  padding: 18px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(34, 35, 59, 0.18);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.clock-container:hover .clock-time {
+  color: #6ee7b7;
+  transform: scale(1.05);
+}
